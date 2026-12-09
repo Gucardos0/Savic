@@ -238,7 +238,7 @@ img {
   color: var(--cor-branco);
   background:
     linear-gradient(90deg, rgba(29, 4, 7, 0.94) 0%, rgba(29, 4, 7, 0.78) 45%, rgba(29, 4, 7, 0.3) 100%),
-    url("/imagens/savic-foto-de-fundo.png") center / cover,
+    url("imagens/savic-foto-de-fundo.png") center / cover,
     var(--cor-vinho-800);
 }
 .hero__conteudo {
@@ -457,7 +457,7 @@ img {
 
 .capitulo__foto {
     aspect-ratio: 16 / 9;
-    background-image: url(/imagens/trem-jacana.png);
+    background-image: url(imagens/trem-jacana.png);
     background-size: 100%;
     background-position: center;
     background-repeat: no-repeat;
@@ -467,7 +467,7 @@ img {
 }
 .capitulo__foto2 {
     aspect-ratio: 16 / 9;
-    background-image: url(/imagens/savic-historia-2.png );
+    background-image: url(imagens/savic-historia-2.png );
     background-size: 100%;
     background-position: center;
     background-repeat: no-repeat;
